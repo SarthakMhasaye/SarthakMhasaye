@@ -14,7 +14,7 @@
 
 ###
 
-<p data-importer="text" align="left">- 🔭I’m currently working on Deploy Ai<br>- 📚 I'm currently learning DSA • Full-Stack Development • DevOps<br>- ⚡  How to reach me Sarthakmhasaye01@gmail.com</p>
+<p data-importer="text" align="left">- 🔭Open To Work <br>- 📚 I'm currently learning DSA • Full-Stack Development • DevOps<br>- ⚡  How to reach me Sarthakmhasaye01@gmail.com</p>
 
 ###
 
